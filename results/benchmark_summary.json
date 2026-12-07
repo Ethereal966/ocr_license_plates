@@ -1,0 +1,366 @@
+{
+  "regional_benchmark": {
+    "ablation": [
+      {
+        "variant": "1. Baseline (Raw + Tesseract)",
+        "num_images": 60,
+        "detection_recall_50_pct": 40.0,
+        "mean_iou": 0.399,
+        "char_accuracy_pct": 58.33,
+        "cer_pct": 41.67,
+        "exact_plate_match_pct": 35.0,
+        "mean_latency_ms": 1435.8
+      },
+      {
+        "variant": "2. + Denoise & CLAHE",
+        "num_images": 60,
+        "detection_recall_50_pct": 46.67,
+        "mean_iou": 0.4425,
+        "char_accuracy_pct": 63.57,
+        "cer_pct": 36.43,
+        "exact_plate_match_pct": 40.0,
+        "mean_latency_ms": 1260.1
+      },
+      {
+        "variant": "3. + Perspective & Skew Fix",
+        "num_images": 60,
+        "detection_recall_50_pct": 43.33,
+        "mean_iou": 0.4252,
+        "char_accuracy_pct": 62.86,
+        "cer_pct": 37.14,
+        "exact_plate_match_pct": 43.33,
+        "mean_latency_ms": 1312.8
+      },
+      {
+        "variant": "4. Full Pipeline (+Seg & Post)",
+        "num_images": 60,
+        "detection_recall_50_pct": 90.0,
+        "mean_iou": 0.7293,
+        "char_accuracy_pct": 90.95,
+        "cer_pct": 9.05,
+        "exact_plate_match_pct": 88.33,
+        "mean_latency_ms": 945.6
+      }
+    ],
+    "full_overall": {
+      "variant": "4. Full Pipeline (+Seg & Post)",
+      "num_images": 60,
+      "detection_recall_50_pct": 90.0,
+      "mean_iou": 0.7293,
+      "char_accuracy_pct": 90.95,
+      "cer_pct": 9.05,
+      "exact_plate_match_pct": 88.33,
+      "mean_latency_ms": 945.6
+    },
+    "standard_conditions_summary": {
+      "count": 56,
+      "exact_match_pct": 92.86,
+      "char_accuracy_pct": 95.41,
+      "detection_recall_50_pct": 92.86,
+      "mean_iou": 0.756
+    },
+    "by_region": {
+      "US": {
+        "count": 15,
+        "exact_match_pct": 80.0,
+        "char_accuracy_pct": 83.81,
+        "mean_iou": 0.6394
+      },
+      "EU": {
+        "count": 15,
+        "exact_match_pct": 93.33,
+        "char_accuracy_pct": 99.05,
+        "mean_iou": 0.8023
+      },
+      "UK": {
+        "count": 15,
+        "exact_match_pct": 86.67,
+        "char_accuracy_pct": 91.43,
+        "mean_iou": 0.7698
+      },
+      "GCC": {
+        "count": 15,
+        "exact_match_pct": 93.33,
+        "char_accuracy_pct": 93.33,
+        "mean_iou": 0.7059
+      }
+    },
+    "by_condition": {
+      "clean": {
+        "count": 12,
+        "exact_match_pct": 100.0,
+        "char_accuracy_pct": 100.0,
+        "mean_iou": 0.8101
+      },
+      "skew": {
+        "count": 12,
+        "exact_match_pct": 100.0,
+        "char_accuracy_pct": 100.0,
+        "mean_iou": 0.7802
+      },
+      "perspective": {
+        "count": 8,
+        "exact_match_pct": 75.0,
+        "char_accuracy_pct": 82.14,
+        "mean_iou": 0.6103
+      },
+      "noise": {
+        "count": 8,
+        "exact_match_pct": 100.0,
+        "char_accuracy_pct": 100.0,
+        "mean_iou": 0.8125
+      },
+      "low_light_shadow": {
+        "count": 8,
+        "exact_match_pct": 75.0,
+        "char_accuracy_pct": 85.71,
+        "mean_iou": 0.6776
+      },
+      "blur_glare": {
+        "count": 8,
+        "exact_match_pct": 100.0,
+        "char_accuracy_pct": 100.0,
+        "mean_iou": 0.8058
+      },
+      "severe_challenging": {
+        "count": 4,
+        "exact_match_pct": 25.0,
+        "char_accuracy_pct": 42.86,
+        "mean_iou": 0.3566
+      }
+    },
+    "mean_stage_timings_ms": {
+      "detect_ms": 49.23,
+      "deskew_ms": 5.96,
+      "preprocess_ms": 5.39,
+      "segment_ms": 0.92,
+      "ocr_ms": 884.04,
+      "total_ms": 945.6
+    }
+  },
+  "kaggle_dataset": {
+    "localization_433": {
+      "num_images": 433,
+      "top1_recall_iou50_pct": 61.66,
+      "top1_recall_iou30_pct": 67.9,
+      "topk_recall_iou50_pct": 79.68,
+      "topk_recall_iou30_pct": 86.61,
+      "mean_top1_iou": 0.5003,
+      "mean_topk_iou": 0.6304,
+      "median_topk_iou": 0.7077,
+      "mean_detect_ms": 47.1,
+      "pathway_hits_iou50": {
+        "quad_contour": 118,
+        "morph_blackhat": 62,
+        "morph_tophat": 65,
+        "color_yellow": 26,
+        "color_white": 74
+      }
+    },
+    "verified_ocr_15": {
+      "num_verified_plates": 15,
+      "roi_char_accuracy_pct": 69.23,
+      "roi_exact_match_pct": 0.0,
+      "e2e_char_accuracy_pct": 66.67,
+      "e2e_exact_match_pct": 20.0,
+      "e2e_mean_iou": 0.6921,
+      "records": [
+        {
+          "filename": "Cars0.png",
+          "origin": "India",
+          "ground_truth": "KL01CA2555",
+          "roi_predicted": "KL61CA2555",
+          "roi_cer": 0.1,
+          "roi_exact": 0,
+          "e2e_predicted": "NXAA2555",
+          "e2e_cer": 0.5,
+          "e2e_exact": 0,
+          "e2e_iou": 0.8601,
+          "e2e_ms": 6731.14
+        },
+        {
+          "filename": "Cars14.png",
+          "origin": "North America",
+          "ground_truth": "ALR486",
+          "roi_predicted": "AL4B6",
+          "roi_cer": 0.3333,
+          "roi_exact": 0,
+          "e2e_predicted": "ALR486",
+          "e2e_cer": 0.0,
+          "e2e_exact": 1,
+          "e2e_iou": 0.7562,
+          "e2e_ms": 1520.81
+        },
+        {
+          "filename": "Cars102.png",
+          "origin": "Israel",
+          "ground_truth": "6861136",
+          "roi_predicted": "A6113",
+          "roi_cer": 0.4286,
+          "roi_exact": 0,
+          "e2e_predicted": "6867I4",
+          "e2e_cer": 0.5714,
+          "e2e_exact": 0,
+          "e2e_iou": 0.754,
+          "e2e_ms": 9210.19
+        },
+        {
+          "filename": "Cars107.png",
+          "origin": "India",
+          "ground_truth": "MH20BQ20",
+          "roi_predicted": "M20BQ20",
+          "roi_cer": 0.125,
+          "roi_exact": 0,
+          "e2e_predicted": "V1EE",
+          "e2e_cer": 1.0,
+          "e2e_exact": 0,
+          "e2e_iou": 0.236,
+          "e2e_ms": 7975.4
+        },
+        {
+          "filename": "Cars113.png",
+          "origin": "USA (WA)",
+          "ground_truth": "MPEACHW",
+          "roi_predicted": "MPEACHN",
+          "roi_cer": 0.1429,
+          "roi_exact": 0,
+          "e2e_predicted": "MPEACHA",
+          "e2e_cer": 0.1429,
+          "e2e_exact": 0,
+          "e2e_iou": 0.6687,
+          "e2e_ms": 6273.83
+        },
+        {
+          "filename": "Cars118.png",
+          "origin": "UK",
+          "ground_truth": "JA62UAR",
+          "roi_predicted": "JA62UA",
+          "roi_cer": 0.1429,
+          "roi_exact": 0,
+          "e2e_predicted": "JA62UAR",
+          "e2e_cer": 0.0,
+          "e2e_exact": 1,
+          "e2e_iou": 0.9112,
+          "e2e_ms": 1514.39
+        },
+        {
+          "filename": "Cars140.png",
+          "origin": "India",
+          "ground_truth": "CH01AN0001",
+          "roi_predicted": "C1",
+          "roi_cer": 0.8,
+          "roi_exact": 0,
+          "e2e_predicted": "CH01AN0001",
+          "e2e_cer": 0.0,
+          "e2e_exact": 1,
+          "e2e_iou": 0.7225,
+          "e2e_ms": 1641.82
+        },
+        {
+          "filename": "Cars158.png",
+          "origin": "Costa Rica",
+          "ground_truth": "695299",
+          "roi_predicted": "95299",
+          "roi_cer": 0.1667,
+          "roi_exact": 0,
+          "e2e_predicted": "995299",
+          "e2e_cer": 0.1667,
+          "e2e_exact": 0,
+          "e2e_iou": 0.8959,
+          "e2e_ms": 629.1
+        },
+        {
+          "filename": "Cars176.png",
+          "origin": "USA (CA)",
+          "ground_truth": "EVO9FTW",
+          "roi_predicted": "IV07EJW",
+          "roi_cer": 0.7143,
+          "roi_exact": 0,
+          "e2e_predicted": "V09TW",
+          "e2e_cer": 0.4286,
+          "e2e_exact": 0,
+          "e2e_iou": 0.8921,
+          "e2e_ms": 7703.18
+        },
+        {
+          "filename": "Cars199.png",
+          "origin": "India",
+          "ground_truth": "MH01AE8017",
+          "roi_predicted": "HH01AE01",
+          "roi_cer": 0.3,
+          "roi_exact": 0,
+          "e2e_predicted": "1AE01",
+          "e2e_cer": 0.5,
+          "e2e_exact": 0,
+          "e2e_iou": 0.455,
+          "e2e_ms": 3683.64
+        },
+        {
+          "filename": "Cars203.png",
+          "origin": "UK",
+          "ground_truth": "CZ17KOD",
+          "roi_predicted": "CZ7K0D",
+          "roi_cer": 0.2857,
+          "roi_exact": 0,
+          "e2e_predicted": "CZ7K0D",
+          "e2e_cer": 0.2857,
+          "e2e_exact": 0,
+          "e2e_iou": 0.6072,
+          "e2e_ms": 1339.29
+        },
+        {
+          "filename": "Cars211.png",
+          "origin": "UAE (Dubai)",
+          "ground_truth": "F65022",
+          "roi_predicted": "FGS022",
+          "roi_cer": 0.3333,
+          "roi_exact": 0,
+          "e2e_predicted": "DUBAI",
+          "e2e_cer": 1.0,
+          "e2e_exact": 0,
+          "e2e_iou": 0.1165,
+          "e2e_ms": 2816.8
+        },
+        {
+          "filename": "Cars212.png",
+          "origin": "India",
+          "ground_truth": "KL65H4383",
+          "roi_predicted": "KL5H4383",
+          "roi_cer": 0.1111,
+          "roi_exact": 0,
+          "e2e_predicted": "KL5H4383",
+          "e2e_cer": 0.1111,
+          "e2e_exact": 0,
+          "e2e_iou": 0.8791,
+          "e2e_ms": 1607.1
+        },
+        {
+          "filename": "Cars219.png",
+          "origin": "India",
+          "ground_truth": "KA03MG2784",
+          "roi_predicted": "KA03MG27",
+          "roi_cer": 0.2,
+          "roi_exact": 0,
+          "e2e_predicted": "KA03M6274",
+          "e2e_cer": 0.2,
+          "e2e_exact": 0,
+          "e2e_iou": 0.9556,
+          "e2e_ms": 1727.82
+        },
+        {
+          "filename": "Cars244.png",
+          "origin": "Israel",
+          "ground_truth": "2180127",
+          "roi_predicted": "2827",
+          "roi_cer": 0.4286,
+          "roi_exact": 0,
+          "e2e_predicted": "2186127",
+          "e2e_cer": 0.1429,
+          "e2e_exact": 0,
+          "e2e_iou": 0.6719,
+          "e2e_ms": 404.33
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+webcam_snapshot_*.png
+results/webcam_capture.jpg
+results/demo_out/
+
+# Large Kaggle dataset (re-downloaded via scripts/download_kaggle_dataset.py)
+data/kaggle_car_plates/images/
+data/kaggle_car_plates/annotations/
+
+# Local course submission documents (kept outside the code repository)
+deliverables/

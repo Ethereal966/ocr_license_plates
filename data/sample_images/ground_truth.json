@@ -1,0 +1,861 @@
+{
+  "description": "Multi-region ALPR benchmark suite (US, EU, UK, GCC) under controlled degradations",
+  "num_samples": 60,
+  "regions": [
+    "US",
+    "EU",
+    "UK",
+    "GCC"
+  ],
+  "conditions": [
+    "blur_glare",
+    "clean",
+    "low_light_shadow",
+    "noise",
+    "perspective",
+    "severe_challenging",
+    "skew"
+  ],
+  "records": [
+    {
+      "id": 1,
+      "filename": "sample_01_us_clean.jpg",
+      "plate_text": "ABC1234",
+      "region": "US",
+      "condition": "clean",
+      "bbox_xywh": [
+        263,
+        187,
+        262,
+        127
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 2,
+      "filename": "sample_02_us_clean.jpg",
+      "plate_text": "KTR8492",
+      "region": "US",
+      "condition": "clean",
+      "bbox_xywh": [
+        286,
+        216,
+        270,
+        131
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 3,
+      "filename": "sample_03_us_clean.jpg",
+      "plate_text": "7XMP309",
+      "region": "US",
+      "condition": "clean",
+      "bbox_xywh": [
+        250,
+        213,
+        232,
+        112
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 4,
+      "filename": "sample_04_us_skew.jpg",
+      "plate_text": "BHW5610",
+      "region": "US",
+      "condition": "skew",
+      "bbox_xywh": [
+        261,
+        208,
+        260,
+        153
+      ],
+      "true_skew_deg": 7.82
+    },
+    {
+      "id": 5,
+      "filename": "sample_05_us_skew.jpg",
+      "plate_text": "NVR2748",
+      "region": "US",
+      "condition": "skew",
+      "bbox_xywh": [
+        324,
+        214,
+        219,
+        140
+      ],
+      "true_skew_deg": -12.06
+    },
+    {
+      "id": 6,
+      "filename": "sample_06_us_skew.jpg",
+      "plate_text": "MGD9035",
+      "region": "US",
+      "condition": "skew",
+      "bbox_xywh": [
+        252,
+        204,
+        286,
+        167
+      ],
+      "true_skew_deg": 7.56
+    },
+    {
+      "id": 7,
+      "filename": "sample_07_us_perspective.jpg",
+      "plate_text": "4JKL821",
+      "region": "US",
+      "condition": "perspective",
+      "bbox_xywh": [
+        293,
+        198,
+        220,
+        111
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 8,
+      "filename": "sample_08_us_perspective.jpg",
+      "plate_text": "SYZ6154",
+      "region": "US",
+      "condition": "perspective",
+      "bbox_xywh": [
+        266,
+        217,
+        243,
+        130
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 9,
+      "filename": "sample_09_us_noise.jpg",
+      "plate_text": "DWP3890",
+      "region": "US",
+      "condition": "noise",
+      "bbox_xywh": [
+        254,
+        229,
+        231,
+        112
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 10,
+      "filename": "sample_10_us_noise.jpg",
+      "plate_text": "FHT7426",
+      "region": "US",
+      "condition": "noise",
+      "bbox_xywh": [
+        306,
+        198,
+        268,
+        130
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 11,
+      "filename": "sample_11_us_low_light_shadow.jpg",
+      "plate_text": "8QRT519",
+      "region": "US",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        275,
+        193,
+        248,
+        120
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 12,
+      "filename": "sample_12_us_low_light_shadow.jpg",
+      "plate_text": "VCN4082",
+      "region": "US",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        238,
+        215,
+        245,
+        119
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 13,
+      "filename": "sample_13_us_blur_glare.jpg",
+      "plate_text": "PEX6371",
+      "region": "US",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        304,
+        214,
+        262,
+        127
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 14,
+      "filename": "sample_14_us_blur_glare.jpg",
+      "plate_text": "ZUB2958",
+      "region": "US",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        325,
+        221,
+        224,
+        109
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 15,
+      "filename": "sample_15_us_severe_challenging.jpg",
+      "plate_text": "RKA5017",
+      "region": "US",
+      "condition": "severe_challenging",
+      "bbox_xywh": [
+        318,
+        210,
+        238,
+        115
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 16,
+      "filename": "sample_16_eu_clean.jpg",
+      "plate_text": "KPC1313",
+      "region": "EU",
+      "condition": "clean",
+      "bbox_xywh": [
+        236,
+        255,
+        278,
+        64
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 17,
+      "filename": "sample_17_eu_clean.jpg",
+      "plate_text": "BMA2048",
+      "region": "EU",
+      "condition": "clean",
+      "bbox_xywh": [
+        264,
+        233,
+        340,
+        79
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 18,
+      "filename": "sample_18_eu_clean.jpg",
+      "plate_text": "MHK7592",
+      "region": "EU",
+      "condition": "clean",
+      "bbox_xywh": [
+        190,
+        209,
+        366,
+        85
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 19,
+      "filename": "sample_19_eu_skew.jpg",
+      "plate_text": "FTR4816",
+      "region": "EU",
+      "condition": "skew",
+      "bbox_xywh": [
+        226,
+        214,
+        306,
+        127
+      ],
+      "true_skew_deg": -11.44
+    },
+    {
+      "id": 20,
+      "filename": "sample_20_eu_skew.jpg",
+      "plate_text": "HAM9031",
+      "region": "EU",
+      "condition": "skew",
+      "bbox_xywh": [
+        253,
+        217,
+        364,
+        125
+      ],
+      "true_skew_deg": 6.55
+    },
+    {
+      "id": 21,
+      "filename": "sample_21_eu_skew.jpg",
+      "plate_text": "STG5264",
+      "region": "EU",
+      "condition": "skew",
+      "bbox_xywh": [
+        261,
+        203,
+        355,
+        138
+      ],
+      "true_skew_deg": 9.58
+    },
+    {
+      "id": 22,
+      "filename": "sample_22_eu_perspective.jpg",
+      "plate_text": "DUS8375",
+      "region": "EU",
+      "condition": "perspective",
+      "bbox_xywh": [
+        247,
+        234,
+        292,
+        77
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 23,
+      "filename": "sample_23_eu_perspective.jpg",
+      "plate_text": "FRA6190",
+      "region": "EU",
+      "condition": "perspective",
+      "bbox_xywh": [
+        210,
+        243,
+        371,
+        96
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 24,
+      "filename": "sample_24_eu_noise.jpg",
+      "plate_text": "KBN3407",
+      "region": "EU",
+      "condition": "noise",
+      "bbox_xywh": [
+        254,
+        213,
+        294,
+        68
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 25,
+      "filename": "sample_25_eu_noise.jpg",
+      "plate_text": "WOB2859",
+      "region": "EU",
+      "condition": "noise",
+      "bbox_xywh": [
+        205,
+        250,
+        302,
+        70
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 26,
+      "filename": "sample_26_eu_low_light_shadow.jpg",
+      "plate_text": "LPZ7143",
+      "region": "EU",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        252,
+        224,
+        278,
+        64
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 27,
+      "filename": "sample_27_eu_low_light_shadow.jpg",
+      "plate_text": "AUG5920",
+      "region": "EU",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        175,
+        214,
+        364,
+        84
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 28,
+      "filename": "sample_28_eu_blur_glare.jpg",
+      "plate_text": "NBG4681",
+      "region": "EU",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        287,
+        245,
+        280,
+        65
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 29,
+      "filename": "sample_29_eu_blur_glare.jpg",
+      "plate_text": "DDN8024",
+      "region": "EU",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        303,
+        254,
+        274,
+        64
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 30,
+      "filename": "sample_30_eu_severe_challenging.jpg",
+      "plate_text": "BON3756",
+      "region": "EU",
+      "condition": "severe_challenging",
+      "bbox_xywh": [
+        212,
+        230,
+        321,
+        74
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 31,
+      "filename": "sample_31_uk_clean.jpg",
+      "plate_text": "AB12CDE",
+      "region": "UK",
+      "condition": "clean",
+      "bbox_xywh": [
+        239,
+        211,
+        336,
+        80
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 32,
+      "filename": "sample_32_uk_clean.jpg",
+      "plate_text": "YK21HVR",
+      "region": "UK",
+      "condition": "clean",
+      "bbox_xywh": [
+        233,
+        253,
+        274,
+        65
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 33,
+      "filename": "sample_33_uk_clean.jpg",
+      "plate_text": "LD68MNP",
+      "region": "UK",
+      "condition": "clean",
+      "bbox_xywh": [
+        258,
+        225,
+        267,
+        63
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 34,
+      "filename": "sample_34_uk_skew.jpg",
+      "plate_text": "RX19KWT",
+      "region": "UK",
+      "condition": "skew",
+      "bbox_xywh": [
+        221,
+        194,
+        309,
+        123
+      ],
+      "true_skew_deg": 9.93
+    },
+    {
+      "id": 35,
+      "filename": "sample_35_uk_skew.jpg",
+      "plate_text": "GJ70BZF",
+      "region": "UK",
+      "condition": "skew",
+      "bbox_xywh": [
+        272,
+        205,
+        345,
+        136
+      ],
+      "true_skew_deg": 9.68
+    },
+    {
+      "id": 36,
+      "filename": "sample_36_uk_skew.jpg",
+      "plate_text": "BD64XPL",
+      "region": "UK",
+      "condition": "skew",
+      "bbox_xywh": [
+        251,
+        222,
+        361,
+        137
+      ],
+      "true_skew_deg": 8.93
+    },
+    {
+      "id": 37,
+      "filename": "sample_37_uk_perspective.jpg",
+      "plate_text": "CN17SRF",
+      "region": "UK",
+      "condition": "perspective",
+      "bbox_xywh": [
+        203,
+        229,
+        357,
+        94
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 38,
+      "filename": "sample_38_uk_perspective.jpg",
+      "plate_text": "EF22TVK",
+      "region": "UK",
+      "condition": "perspective",
+      "bbox_xywh": [
+        235,
+        202,
+        322,
+        92
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 39,
+      "filename": "sample_39_uk_noise.jpg",
+      "plate_text": "HN69WDM",
+      "region": "UK",
+      "condition": "noise",
+      "bbox_xywh": [
+        215,
+        244,
+        359,
+        85
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 40,
+      "filename": "sample_40_uk_noise.jpg",
+      "plate_text": "KP15JGR",
+      "region": "UK",
+      "condition": "noise",
+      "bbox_xywh": [
+        245,
+        212,
+        296,
+        70
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 41,
+      "filename": "sample_41_uk_low_light_shadow.jpg",
+      "plate_text": "MA20ZCH",
+      "region": "UK",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        197,
+        212,
+        322,
+        76
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 42,
+      "filename": "sample_42_uk_low_light_shadow.jpg",
+      "plate_text": "NV66PTX",
+      "region": "UK",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        211,
+        257,
+        293,
+        69
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 43,
+      "filename": "sample_43_uk_blur_glare.jpg",
+      "plate_text": "OV18FBL",
+      "region": "UK",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        206,
+        213,
+        312,
+        74
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 44,
+      "filename": "sample_44_uk_blur_glare.jpg",
+      "plate_text": "RJ71DYM",
+      "region": "UK",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        232,
+        223,
+        292,
+        69
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 45,
+      "filename": "sample_45_uk_severe_challenging.jpg",
+      "plate_text": "WK23NSQ",
+      "region": "UK",
+      "condition": "severe_challenging",
+      "bbox_xywh": [
+        279,
+        242,
+        307,
+        73
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 46,
+      "filename": "sample_46_gcc_clean.jpg",
+      "plate_text": "4829KSA",
+      "region": "GCC",
+      "condition": "clean",
+      "bbox_xywh": [
+        232,
+        231,
+        319,
+        84
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 47,
+      "filename": "sample_47_gcc_clean.jpg",
+      "plate_text": "7315RUH",
+      "region": "GCC",
+      "condition": "clean",
+      "bbox_xywh": [
+        289,
+        242,
+        266,
+        70
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 48,
+      "filename": "sample_48_gcc_clean.jpg",
+      "plate_text": "2904JED",
+      "region": "GCC",
+      "condition": "clean",
+      "bbox_xywh": [
+        258,
+        254,
+        285,
+        75
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 49,
+      "filename": "sample_49_gcc_skew.jpg",
+      "plate_text": "6183DMM",
+      "region": "GCC",
+      "condition": "skew",
+      "bbox_xywh": [
+        219,
+        189,
+        321,
+        153
+      ],
+      "true_skew_deg": -13.7
+    },
+    {
+      "id": 50,
+      "filename": "sample_50_gcc_skew.jpg",
+      "plate_text": "5472BHR",
+      "region": "GCC",
+      "condition": "skew",
+      "bbox_xywh": [
+        268,
+        205,
+        355,
+        130
+      ],
+      "true_skew_deg": 6.04
+    },
+    {
+      "id": 51,
+      "filename": "sample_51_gcc_skew.jpg",
+      "plate_text": "8051DXB",
+      "region": "GCC",
+      "condition": "skew",
+      "bbox_xywh": [
+        258,
+        218,
+        281,
+        135
+      ],
+      "true_skew_deg": 13.84
+    },
+    {
+      "id": 52,
+      "filename": "sample_52_gcc_perspective.jpg",
+      "plate_text": "3694AUH",
+      "region": "GCC",
+      "condition": "perspective",
+      "bbox_xywh": [
+        262,
+        230,
+        351,
+        94
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 53,
+      "filename": "sample_53_gcc_perspective.jpg",
+      "plate_text": "9217MCT",
+      "region": "GCC",
+      "condition": "perspective",
+      "bbox_xywh": [
+        266,
+        224,
+        338,
+        95
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 54,
+      "filename": "sample_54_gcc_noise.jpg",
+      "plate_text": "1548KWT",
+      "region": "GCC",
+      "condition": "noise",
+      "bbox_xywh": [
+        208,
+        242,
+        330,
+        87
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 55,
+      "filename": "sample_55_gcc_noise.jpg",
+      "plate_text": "4063SHJ",
+      "region": "GCC",
+      "condition": "noise",
+      "bbox_xywh": [
+        210,
+        204,
+        323,
+        85
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 56,
+      "filename": "sample_56_gcc_low_light_shadow.jpg",
+      "plate_text": "7820ABH",
+      "region": "GCC",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        212,
+        224,
+        290,
+        77
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 57,
+      "filename": "sample_57_gcc_low_light_shadow.jpg",
+      "plate_text": "6395TBF",
+      "region": "GCC",
+      "condition": "low_light_shadow",
+      "bbox_xywh": [
+        262,
+        231,
+        317,
+        83
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 58,
+      "filename": "sample_58_gcc_blur_glare.jpg",
+      "plate_text": "2174MDN",
+      "region": "GCC",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        295,
+        240,
+        284,
+        75
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 59,
+      "filename": "sample_59_gcc_blur_glare.jpg",
+      "plate_text": "8539QSM",
+      "region": "GCC",
+      "condition": "blur_glare",
+      "bbox_xywh": [
+        221,
+        215,
+        324,
+        85
+      ],
+      "true_skew_deg": 0.0
+    },
+    {
+      "id": 60,
+      "filename": "sample_60_gcc_severe_challenging.jpg",
+      "plate_text": "3940HAF",
+      "region": "GCC",
+      "condition": "severe_challenging",
+      "bbox_xywh": [
+        269,
+        238,
+        257,
+        68
+      ],
+      "true_skew_deg": 0.0
+    }
+  ]
+}

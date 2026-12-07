@@ -1,0 +1,20 @@
+{
+  "description": "Manually verified real-world OCR ground truth subset from Kaggle andrewmvd/car-plate-detection",
+  "records": [
+    {"filename": "Cars0.png",   "plate_text": "KL01CA2555", "region": "AUTO", "origin": "India"},
+    {"filename": "Cars14.png",  "plate_text": "ALR486",     "region": "AUTO", "origin": "North America"},
+    {"filename": "Cars102.png", "plate_text": "6861136",    "region": "AUTO", "origin": "Israel"},
+    {"filename": "Cars107.png", "plate_text": "MH20BQ20",   "region": "AUTO", "origin": "India"},
+    {"filename": "Cars113.png", "plate_text": "MPEACHW",    "region": "AUTO", "origin": "USA (WA)"},
+    {"filename": "Cars118.png", "plate_text": "JA62UAR",    "region": "UK",   "origin": "UK"},
+    {"filename": "Cars140.png", "plate_text": "CH01AN0001", "region": "AUTO", "origin": "India"},
+    {"filename": "Cars158.png", "plate_text": "695299",     "region": "AUTO", "origin": "Costa Rica"},
+    {"filename": "Cars176.png", "plate_text": "EVO9FTW",    "region": "US",   "origin": "USA (CA)"},
+    {"filename": "Cars199.png", "plate_text": "MH01AE8017", "region": "AUTO", "origin": "India"},
+    {"filename": "Cars203.png", "plate_text": "CZ17KOD",    "region": "UK",   "origin": "UK"},
+    {"filename": "Cars211.png", "plate_text": "F65022",     "region": "AUTO", "origin": "UAE (Dubai)"},
+    {"filename": "Cars212.png", "plate_text": "KL65H4383",  "region": "AUTO", "origin": "India"},
+    {"filename": "Cars219.png", "plate_text": "KA03MG2784", "region": "AUTO", "origin": "India"},
+    {"filename": "Cars244.png", "plate_text": "2180127",    "region": "AUTO", "origin": "Israel"}
+  ]
+}
